@@ -7,11 +7,12 @@
 3. Если есть необходимость для тестирования одной из программ использовать сервер testfairy.com, то все остальные программы, основанные на NextGIS Web, должны быть удалены из системы.
 
 Полезные ссылки по проблеме:
-Инструкция для отладки: http://stackoverflow.com/a/6072364
 
-http://stackoverflow.com/questions/3774282/securityexception-caller-uid-xxxx-is-different-than-the-authenticators-uid
+Инструкция для отладки: http://stackoverflow.com/a/6072364  
 
-https://bugzilla.mozilla.org/show_bug.cgi?id=716798
+http://stackoverflow.com/questions/3774282/securityexception-caller-uid-xxxx-is-different-than-the-authenticators-uid  
+
+https://bugzilla.mozilla.org/show_bug.cgi?id=716798  
 
 http://stackoverflow.com/questions/10300534/securityexception-when-trying-to-add-an-account
 
