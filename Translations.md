@@ -1,0 +1,1 @@
+https://github.com/nextgis/android_maplib/wiki/Translations
