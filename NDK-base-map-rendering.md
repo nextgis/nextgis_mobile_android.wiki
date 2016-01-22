@@ -5,3 +5,6 @@
 * Main dependency - GLFW
 * Build under Linux/Mac OS X/Android/iOS
 
+## G3M
+* License - 2 clauses BSD license
+
