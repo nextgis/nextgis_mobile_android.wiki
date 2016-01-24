@@ -13,6 +13,11 @@
 * Notes - very complicated code
 
 ## WhirlyGlobe
+* Android >= 4.0?
+* License - Apache 2.0 license
+* Dependencies - proj, shapelib ...
+* Build under Android (under dev)/iOS
+* Notes - not active development
 
 ## Scobbler
 * Android >= 4.0 - API level 14 
