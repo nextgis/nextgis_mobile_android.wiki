@@ -1,6 +1,6 @@
 # Candidate features
 ## Mapbox Android/iOS SDK
-* Android >= 4.0.4
+* Android >= 4.0.4 API level 15
 * License - Mapbox own
 * Main dependency - GLFW
 * Build under Linux/Mac OS X/Android/iOS
@@ -25,4 +25,16 @@
 * Dependencies ?
 * Build under Android/iOS
 * Notes - offline geocoder and routing
+
+## QMapControl
+* Dependencies - Qt
+* Build under desctop only 
+* Notes - no mobile/3d support
+
+## Mapsme
+* Android >= 4.0.4 API level 15
+* License - apache 2
+* Main dependency - Qt5
+* Build under Linux/Android/iOS
+* Notes - android:glEsVersion="0x00020000"
 
