@@ -4,13 +4,14 @@
 * License - Mapbox own
 * Main dependency - GLFW
 * Build under Linux/Mac OS X/Android/iOS
+* Notes - most perspective
 
 ## G3M
 * Android >= 3.0 API level 11
 * License - 2 clauses BSD license
 * Dependencies - no dependencies!
 * Build under Android/iOS
-* Notes - very complicated code
+* Notes - very complicated code, mixin java and c code
 
 ## WhirlyGlobe
 * Android >= 4.3 API SDK 18
@@ -36,7 +37,7 @@
 * License - apache 2
 * Main dependency - Qt5
 * Build under Linux/Android/iOS
-* Notes - android:glEsVersion="0x00020000"
+* Notes - android:glEsVersion="0x00020000", to big as qt
 
 ## Cocos2d
 * Notes - Use libGLFW so it'd second level dependency - not interesting
