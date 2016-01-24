@@ -13,7 +13,7 @@
 * Notes - very complicated code
 
 ## WhirlyGlobe
-* Android >= 4.0?
+* Android >= 4.3 API SDK 18
 * License - Apache 2.0 license
 * Dependencies - proj, shapelib ...
 * Build under Android (under dev)/iOS
