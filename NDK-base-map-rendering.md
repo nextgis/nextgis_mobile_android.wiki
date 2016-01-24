@@ -6,7 +6,7 @@
 * Build under Linux/Mac OS X/Android/iOS
 
 ## G3M
-* Android >= 3.0 AIL level 11
+* Android >= 3.0 API level 11
 * License - 2 clauses BSD license
 * Dependencies ?
 * Build under Android/iOS
