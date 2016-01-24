@@ -38,3 +38,5 @@
 * Build under Linux/Android/iOS
 * Notes - android:glEsVersion="0x00020000"
 
+## Cocos2d
+* Notes - Use libGLFW so it'd second level dependency - not interesting
