@@ -8,7 +8,7 @@
 ## G3M
 * Android >= 3.0 API level 11
 * License - 2 clauses BSD license
-* Dependencies ?
+* Dependencies - no dependencies!
 * Build under Android/iOS
 * Notes - very complicated code
 
