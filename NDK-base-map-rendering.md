@@ -35,7 +35,7 @@
 ## Mapsme
 * Android >= 4.0.4 API level 15
 * License - apache 2
-* Main dependency - Qt5
+* Main dependency - GLES2, EGL
 * Build under Linux/Android/iOS
 * Notes - android:glEsVersion="0x00020000", to big as qt
 
