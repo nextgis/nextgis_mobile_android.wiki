@@ -37,7 +37,7 @@
 * License - apache 2
 * Main dependency - GLES2, EGL
 * Build under Linux/Android/iOS
-* Notes - android:glEsVersion="0x00020000", to big as qt
+* Notes - android:glEsVersion="0x00020000", different code for each platform
 
 ## Cocos2d
 * Notes - Use libGLFW so it'd second level dependency - not interesting
