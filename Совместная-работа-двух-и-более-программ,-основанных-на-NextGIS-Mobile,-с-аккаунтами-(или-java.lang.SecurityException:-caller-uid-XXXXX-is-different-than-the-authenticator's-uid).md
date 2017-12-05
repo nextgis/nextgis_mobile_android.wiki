@@ -6,7 +6,31 @@
 
 3. Если есть необходимость для тестирования одной из программ использовать сервер testfairy.com, то все остальные программы, основанные на NextGIS Web, должны быть удалены из системы.
 
+4. В соответствии с руководством от Google (ссылка ниже) в манифесте приложения должен быть подобный код:
+```
+<service ...>
+   <intent-filter>
+      <action android:name="android.accounts.AccountAuthenticator" />
+   </intent-filter>
+   <meta-data android:name="android.accounts.AccountAuthenticator"
+             android:resource="@xml/authenticator" />
+</service>
+```
+Если на устройстве установлено два приложения с одинаковым accountType (в нашем случае "com.nextgis.account"), но в одном из приложений данного кода в манифесте нет, то оба приложения будут исправно работать, пока не будет удалено то, где он есть. Приложение без этого кода перестанет работать. При попытке создать подключение через
+```
+AccountManager.addAccountExplicitly()
+```
+будет возникать исключение
+```
+java.lang.SecurityException: uid XXXXX cannot explicitly add accounts of type: com.nextgis.account
+```
+По этой причине полезно проверить работу приложения на "чистом" устройстве, где нет других приложений с тем же accountType.
+
+***
+
 Полезные ссылки по проблеме:
+
+Руководство от Google: https://developer.android.com/training/id-auth/custom_auth.html
 
 Инструкция для отладки: http://stackoverflow.com/a/6072364  
 
